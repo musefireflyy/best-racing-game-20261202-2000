@@ -1,0 +1,9 @@
+out/
+node_modules/
+# Never let wallet material into the repo (owner.json stays committed — RULES requires it).
+*-keypair.json
+makefun-keypair.json
+*-seed.txt
+makefun-seed.txt
+*.pem
+.env
